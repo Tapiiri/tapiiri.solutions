@@ -23,4 +23,9 @@ providers:
     # in apply.
     token: env/HETZNER_TOKEN
 
-zones: {}
+zones:
+  tapiiri.solutions.:
+    sources:
+      - config
+    targets:
+      - hetzner
