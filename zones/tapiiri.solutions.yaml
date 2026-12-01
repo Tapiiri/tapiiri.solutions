@@ -1,0 +1,11 @@
+# tapiiri.solutions, dumped from Hetzner by the onboard workflow.
+#
+# octoDNS owns this zone completely: anything in Hetzner that is absent
+# here gets deleted. Do not edit the zone in the Hetzner Console.
+---
+? ''
+: type: NS
+  values:
+  - helium.ns.hetzner.de.
+  - hydrogen.ns.hetzner.com.
+  - oxygen.ns.hetzner.com.
